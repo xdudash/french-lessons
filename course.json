@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "onLanguage": "на французском",
+  "translations": [
+    "ru",
+    "en",
+    "ar",
+    "es",
+    "pt"
+  ],
+  "specialLetters": "é, è, ê, à, ç, ô",
+  "foreignLetters": "[ñãõåäößąęłśżźćńšžčřěğşıİ]",
+  "foreignWords": [
+    "buenas",
+    "buenos",
+    "buongiorno",
+    "gracias",
+    "grazie",
+    "hola",
+    "obrigada",
+    "obrigado",
+    "perché",
+    "scusi",
+    "señor",
+    "signora"
+  ],
+  "script": "latin",
+  "spell": {
+    "target": "fr",
+    "ui": {
+      "ru": "ru",
+      "en": "en-gb"
+    }
+  }
+}
